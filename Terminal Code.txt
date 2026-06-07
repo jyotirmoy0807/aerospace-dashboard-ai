@@ -1,0 +1,19 @@
+Terminal 1 (The AI Brain):
+
+Bash
+ollama run llama3.1:8b
+(Wait until you see the >>> prompt, then leave it running in the background).
+
+Terminal 2 (The Python Server):
+
+Bash
+cd "D:\Project X"
+python -m uvicorn rocket_api:app --reload --port 8000
+(Wait until it says INFO: Application startup complete).
+
+Terminal 3 (The React Dashboard):
+
+Bash
+cd "D:\Project X\aerospace-dashboard"
+npm run dev
+Open http://localhost:5173 in your browser. Enter your test parameters (O/F Ratio: 2.6, Thrust: 1200) and click "Analyze Configuration".
